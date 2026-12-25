@@ -6,7 +6,7 @@ Hier steht, was im Projekt entschieden wurde und warum.
 
 | Entscheidung | Grund |
 |---|---|
-| Aufteilung in 10 Dateien in Originalreihenfolge, die ersten Dateien bekommen eine Zeile mehr | 45.211 lässt sich nicht glatt durch 10 teilen |
+| Aufteilung in 10 Dateien in Originalreihenfolge, die erste Datei bekommt eine Zeile mehr | 45.211 lässt sich nicht glatt durch 10 teilen |
 | Dateinamen `lieferung_01.csv` bis `lieferung_10.csv` ohne Datum | Der Datensatz enthält kein Jahr, ein Datum wäre erfunden |
 | Zeilen werden als Text kopiert | Die Werte bleiben genau wie in der Quelle |
 

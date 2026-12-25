@@ -106,7 +106,7 @@ Die Fehlerliste nennt Datei, Zeile, Spalte, Fehlerart, Grund und Wert. Sie steht
 
 ## Start in 3 Befehlen (Windows)
 
-Voraussetzung ist Python 3.12 oder neuer, getestet mit Python 3.15. Im Projektordner in PowerShell ausführen:
+Voraussetzung ist Python 3.12 oder neuer, getestet mit Python 3.14 und 3.15. Im Projektordner in PowerShell ausführen:
 
 ```powershell
 py -m venv .venv
