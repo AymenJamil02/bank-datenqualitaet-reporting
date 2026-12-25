@@ -7,8 +7,9 @@ __pycache__/
 data/
 output/bankdaten.db
 
-# Private Notizen
+# Persönliche Notizen
 privat/
+STATUS.md
 
 # Temporäre Dateien (auch die Sperrdatei, wenn Excel den Report offen hat)
 _tmp/

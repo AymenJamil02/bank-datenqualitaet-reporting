@@ -1,4 +1,4 @@
-"""Schritt 5: Messen, wie gut die Prüfregeln eingebaute Fehler finden.
+"""Schritt 4: Messen, wie gut die Prüfregeln eingebaute Fehler finden.
 
 Ablauf:
 1. Originaldaten prüfen und das Ergebnis festhalten.

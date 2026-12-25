@@ -42,7 +42,7 @@ KATEGORIEN = {
 # None = keine Grenze. Der Kontostand (balance) darf negativ sein.
 GRENZEN = {
     "age": (18, 100),        # Alter in Jahren
-    "balance": (None, None),  # Kontostand in Euro
+    "balance": (None, None),  # durchschnittlicher Kontostand im Jahr in Euro
     "day": (1, 31),          # Tag im Monat
     "duration": (0, 7200),   # Gesprächsdauer in Sekunden, höchstens 2 Stunden
     "campaign": (1, 100),    # Kontakte in dieser Kampagne

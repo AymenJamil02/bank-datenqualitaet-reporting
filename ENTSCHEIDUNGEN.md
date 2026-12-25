@@ -46,3 +46,23 @@ Hier steht, was im Projekt entschieden wurde und warum.
 | „Gefunden“ zählt nur bei richtiger Zeile und richtiger Fehlerart | Eine zufällige andere Meldung soll nicht als Treffer gelten |
 | Seed 42, 100 verschiedene Zeilen, keine schon im Original gemeldete Zeile | Der Test ist wiederholbar und die Treffer sind eindeutig |
 | Die Regeln werden nach der Messung nicht geändert | Sonst würde der Test nur noch bestätigen, was vorher angepasst wurde |
+
+## Kennzahlen und Report
+
+| Entscheidung | Grund |
+|---|---|
+| „Anzahl der Kontakte“ steht zweimal im Report: als Summe je Gruppe und als eigene Tabelle mit Abschlussquote | Beide Lesarten sind sinnvoll |
+| Altersgruppen in Zehnerschritten, unten 18 bis 29 und oben 60 und älter | Leicht verständlich, jede Gruppe hat über 1.700 Datensätze |
+| Im Report stehen feste Werte statt Excel-Formeln | Gerechnet wird nur an einer Stelle, in SQL. Der Abgleich prüft, dass beides übereinstimmt |
+| Diagramme für Monat und Beruf, ohne Werteachse | Hier sind die Unterschiede am besten zu sehen. Die Werte stehen direkt an den Balken |
+| Der Abgleich rundet auf 10 Nachkommastellen | Die Excel-Datei speichert Kommazahlen mit 16 Stellen, Python rechnet mit 17 |
+| `report.xlsx` und die Ergebnisse des Fehlertests liegen im Repository | Man sieht das Ergebnis, ohne das Programm zu starten |
+| Die Datenbank liegt nicht im Repository | Sie enthält fast alle Rohdaten und entsteht beim ersten Start von selbst |
+
+## Technik
+
+| Entscheidung | Grund |
+|---|---|
+| Feste Versionen in `requirements.txt` | Das Ergebnis bleibt wiederholbar |
+| Ein Startskript für alle Schritte | Ein Befehl genügt, jede Datei bleibt trotzdem für sich verständlich |
+| `STATUS.md` und `privat/` stehen in `.gitignore` | Persönliche Notizen gehören nicht in ein öffentliches Repository |

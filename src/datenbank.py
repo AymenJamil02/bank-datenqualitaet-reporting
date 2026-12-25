@@ -1,4 +1,4 @@
-"""Schritt 4: Geprüfte Lieferungen in SQLite laden und Kennzahlen abfragen."""
+"""Schritt 3: Geprüfte Lieferungen in SQLite laden. Außerdem: Kennzahlen abfragen."""
 
 import hashlib
 import sqlite3
