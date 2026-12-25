@@ -1,0 +1,15 @@
+# Virtuelle Umgebung und Python-Zwischendateien
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Rohdaten und daraus erzeugte Dateien (werden per Skript neu erstellt)
+data/
+output/bankdaten.db
+
+# Private Notizen
+privat/
+
+# Temporäre Dateien (auch die Sperrdatei, wenn Excel den Report offen hat)
+_tmp/
+~$*.xlsx
