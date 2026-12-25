@@ -1,0 +1,101 @@
+﻿datei;zeile;spalte;fehlerart;alter_wert;neuer_wert;gefunden
+lieferung_10.csv;1218;campaign;Leerer Wert;1; ;ja
+lieferung_02.csv;2776;marital;Leerer Wert;married;;ja
+lieferung_01.csv;1641;month;Leerer Wert;may;;ja
+lieferung_04.csv;4462;poutcome;Leerer Wert;unknown; ;ja
+lieferung_04.csv;2487;previous;Leerer Wert;0;;ja
+lieferung_04.csv;1066;contact;Leerer Wert;cellular;;ja
+lieferung_03.csv;103;loan;Leerer Wert;no; ;ja
+lieferung_02.csv;2197;pdays;Leerer Wert;-1; ;ja
+lieferung_10.csv;3661;duration;Leerer Wert;852;;ja
+lieferung_08.csv;4096;default;Leerer Wert;no; ;ja
+lieferung_02.csv;1177;marital;Leerer Wert;married;;ja
+lieferung_09.csv;2532;education;Leerer Wert;secondary;;ja
+lieferung_07.csv;526;balance;Leerer Wert;2173; ;ja
+lieferung_01.csv;2084;marital;Leerer Wert;married; ;ja
+lieferung_01.csv;1954;campaign;Leerer Wert;4; ;ja
+lieferung_02.csv;1620;y;Leerer Wert;no; ;ja
+lieferung_04.csv;766;age;Leerer Wert;48;;ja
+lieferung_04.csv;1685;contact;Leerer Wert;cellular; ;ja
+lieferung_08.csv;1473;education;Leerer Wert;secondary; ;ja
+lieferung_09.csv;3287;pdays;Leerer Wert;-1;;ja
+lieferung_01.csv;1741;duration;Falscher Datentyp;136;abc;ja
+lieferung_09.csv;615;pdays;Falscher Datentyp;-1;12,5;ja
+lieferung_03.csv;3990;campaign;Falscher Datentyp;1;n/a;ja
+lieferung_10.csv;1903;campaign;Falscher Datentyp;1;abc;ja
+lieferung_08.csv;4068;previous;Falscher Datentyp;0;12,5;ja
+lieferung_07.csv;368;previous;Falscher Datentyp;8;n/a;ja
+lieferung_04.csv;884;balance;Falscher Datentyp;409;12,5;ja
+lieferung_07.csv;2315;previous;Falscher Datentyp;4;n/a;ja
+lieferung_09.csv;2452;campaign;Falscher Datentyp;3;abc;ja
+lieferung_05.csv;148;campaign;Falscher Datentyp;5;12,5;ja
+lieferung_01.csv;427;duration;Falscher Datentyp;196;abc;ja
+lieferung_03.csv;1422;age;Falscher Datentyp;36;12,5;ja
+lieferung_07.csv;571;previous;Falscher Datentyp;0;12,5;ja
+lieferung_05.csv;4215;balance;Falscher Datentyp;109;abc;ja
+lieferung_05.csv;127;balance;Falscher Datentyp;-11;abc;ja
+lieferung_03.csv;1148;age;Falscher Datentyp;57;3x;ja
+lieferung_04.csv;548;previous;Falscher Datentyp;0;abc;ja
+lieferung_05.csv;3976;previous;Falscher Datentyp;0;n/a;ja
+lieferung_02.csv;2178;balance;Falscher Datentyp;391;3x;ja
+lieferung_02.csv;1558;campaign;Falscher Datentyp;16;n/a;ja
+lieferung_06.csv;2294;housing;Ungültige Kategorie;yes;yes ;ja
+lieferung_02.csv;1818;y;Ungültige Kategorie;no;NO;ja
+lieferung_06.csv;922;default;Ungültige Kategorie;no;no ;ja
+lieferung_05.csv;4458;default;Ungültige Kategorie;no;no ;ja
+lieferung_09.csv;3399;housing;Ungültige Kategorie;no;NO;ja
+lieferung_04.csv;3773;loan;Ungültige Kategorie;yes;YES;ja
+lieferung_01.csv;2849;poutcome;Ungültige Kategorie;unknown;UNKNOWN;ja
+lieferung_07.csv;2984;marital;Ungültige Kategorie;married;marrie;ja
+lieferung_08.csv;3497;default;Ungültige Kategorie;no;n;ja
+lieferung_02.csv;3660;loan;Ungültige Kategorie;no;n;ja
+lieferung_06.csv;2203;y;Ungültige Kategorie;no;no ;ja
+lieferung_02.csv;644;default;Ungültige Kategorie;no;no ;ja
+lieferung_09.csv;12;default;Ungültige Kategorie;no;n;ja
+lieferung_05.csv;1130;marital;Ungültige Kategorie;single;single ;ja
+lieferung_10.csv;511;job;Ungültige Kategorie;housemaid;housemai;ja
+lieferung_09.csv;4369;marital;Ungültige Kategorie;married;marrie;ja
+lieferung_06.csv;1096;loan;Ungültige Kategorie;no;n;ja
+lieferung_09.csv;1671;poutcome;Ungültige Kategorie;unknown;unknow;ja
+lieferung_03.csv;3560;housing;Ungültige Kategorie;no;no ;ja
+lieferung_02.csv;38;month;Ungültige Kategorie;may;ma;ja
+lieferung_01.csv;3005;duration;Unplausibler Wert;108;1080;nein
+lieferung_10.csv;2649;day;Unplausibler Wert;22;32;ja
+lieferung_04.csv;1373;duration;Unplausibler Wert;212;2120;nein
+lieferung_05.csv;882;day;Unplausibler Wert;4;32;ja
+lieferung_02.csv;709;day;Unplausibler Wert;23;32;ja
+lieferung_04.csv;1694;duration;Unplausibler Wert;43;430;nein
+lieferung_02.csv;2099;age;Unplausibler Wert;29;290;ja
+lieferung_06.csv;2307;age;Unplausibler Wert;36;360;ja
+lieferung_05.csv;134;day;Unplausibler Wert;30;32;ja
+lieferung_07.csv;2590;campaign;Unplausibler Wert;2;20;nein
+lieferung_10.csv;973;day;Unplausibler Wert;1;32;ja
+lieferung_06.csv;1305;day;Unplausibler Wert;29;32;ja
+lieferung_03.csv;1618;day;Unplausibler Wert;16;31;ja
+lieferung_06.csv;1656;age;Unplausibler Wert;57;570;ja
+lieferung_06.csv;679;age;Unplausibler Wert;46;460;ja
+lieferung_04.csv;168;age;Unplausibler Wert;28;280;ja
+lieferung_10.csv;3233;day;Unplausibler Wert;14;31;ja
+lieferung_04.csv;3934;campaign;Unplausibler Wert;3;30;nein
+lieferung_10.csv;4109;age;Unplausibler Wert;63;630;ja
+lieferung_10.csv;1782;duration;Unplausibler Wert;441;4410;nein
+lieferung_02.csv;159;previous;Widerspruch;0;2;ja
+lieferung_09.csv;3754;previous;Widerspruch;0;2;ja
+lieferung_10.csv;926;duration;Widerspruch;239;0;ja
+lieferung_03.csv;2174;previous;Widerspruch;0;2;ja
+lieferung_08.csv;3360;poutcome;Widerspruch;unknown;success;ja
+lieferung_04.csv;2481;previous;Widerspruch;0;2;ja
+lieferung_03.csv;1667;poutcome;Widerspruch;unknown;success;ja
+lieferung_07.csv;3170;poutcome;Widerspruch;unknown;success;ja
+lieferung_06.csv;2263;previous;Widerspruch;7;0;ja
+lieferung_04.csv;4129;previous;Widerspruch;0;2;ja
+lieferung_10.csv;1256;poutcome;Widerspruch;unknown;success;ja
+lieferung_10.csv;4412;previous;Widerspruch;0;2;ja
+lieferung_09.csv;334;previous;Widerspruch;11;0;ja
+lieferung_04.csv;830;previous;Widerspruch;0;2;ja
+lieferung_10.csv;4179;previous;Widerspruch;0;2;ja
+lieferung_05.csv;3169;previous;Widerspruch;0;2;ja
+lieferung_01.csv;3667;previous;Widerspruch;0;2;ja
+lieferung_04.csv;1448;poutcome;Widerspruch;unknown;success;ja
+lieferung_01.csv;2105;poutcome;Widerspruch;unknown;success;ja
+lieferung_05.csv;2590;poutcome;Widerspruch;unknown;success;ja

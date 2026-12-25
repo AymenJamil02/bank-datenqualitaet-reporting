@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "zeilen_gesamt": 45211,
+  "original_gemeldete_zeilen": 1,
+  "je_fehlerart": [
+    {
+      "fehlerart": "Leerer Wert",
+      "eingebaut": 20,
+      "gefunden": 20
+    },
+    {
+      "fehlerart": "Falscher Datentyp",
+      "eingebaut": 20,
+      "gefunden": 20
+    },
+    {
+      "fehlerart": "Ungültige Kategorie",
+      "eingebaut": 20,
+      "gefunden": 20
+    },
+    {
+      "fehlerart": "Unplausibler Wert",
+      "eingebaut": 20,
+      "gefunden": 14
+    },
+    {
+      "fehlerart": "Widerspruch",
+      "eingebaut": 20,
+      "gefunden": 20
+    }
+  ],
+  "korrekte_zeilen": 45110,
+  "fehlalarme": 0
+}
